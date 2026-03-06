@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tushar Rokade | Data Analyst</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#020617,#0f172a,#020617);
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+display:flex;
+justify-content:space-between;
+padding:20px 10%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+z-index:100;
+}
+
+nav h2{
+color:#38bdf8;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:#22c55e;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:65px;
+background:linear-gradient(90deg,#38bdf8,#22c55e);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero h2{
+margin-top:10px;
+color:#94a3b8;
+font-weight:300;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+font-size:16px;
+cursor:pointer;
+background:linear-gradient(90deg,#38bdf8,#22c55e);
+color:black;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+/* SECTION */
+
+.section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#38bdf8;
+}
+
+/* GLASS CARD */
+
+.glass{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:15px;
+backdrop-filter:blur(10px);
+padding:30px;
+}
+
+/* ABOUT */
+
+.about{
+max-width:800px;
+margin:auto;
+line-height:1.7;
+color:#cbd5f5;
+text-align:center;
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:25px;
+}
+
+.bar{
+height:8px;
+background:#1e293b;
+border-radius:20px;
+margin-top:8px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+background:linear-gradient(90deg,#38bdf8,#22c55e);
+width:0;
+animation:fill 2s forwards;
+}
+
+@keyframes fill{
+to{width:85%;}
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+.card{
+transition:.4s;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 0 20px #38bdf8;
+}
+
+/* GITHUB */
+
+.github{
+text-align:center;
+margin-top:40px;
+}
+
+.github img{
+max-width:100%;
+margin-top:20px;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact a{
+display:block;
+margin-top:10px;
+color:#38bdf8;
+text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+color:#94a3b8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Tushar</h2>
+
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#github">GitHub</a>
+<a href="#contact">Contact</a>
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Tushar Rokade</h1>
+
+<h2><span id="typing"></span></h2>
+
+<button class="btn" onclick="location.href='#projects'">
+View My Work
+</button>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="glass about">
+
+📊 Passionate about turning data into insights  
+<br><br>
+
+🐍 Skilled in Python, Pandas, NumPy  
+<br><br>
+
+🗄️ Strong knowledge of SQL & Data Cleaning  
+<br><br>
+
+📈 Building interactive dashboards with Power BI  
+<br><br>
+
+🌱 Currently learning Machine Learning
+
+</div>
+
+</section>
+
+
+<!-- SKILLS -->
+
+<section class="section" id="skills">
+
+<h2 class="title">Tech Stack</h2>
+
+<div class="skills">
+
+<div class="glass">
+Python
+<div class="bar"><div class="fill"></div></div>
+</div>
+
+<div class="glass">
+SQL
+<div class="bar"><div class="fill"></div></div>
+</div>
+
+<div class="glass">
+Power BI
+<div class="bar"><div class="fill"></div></div>
+</div>
+
+<div class="glass">
+Excel
+<div class="bar"><div class="fill"></div></div>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="section" id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="glass card">
+<h3>Sales Data Analysis</h3>
+<p>Data Cleaning using Python, EDA with Pandas and visualizations.</p>
+</div>
+
+<div class="glass card">
+<h3>Power BI Business Dashboard</h3>
+<p>Interactive dashboard with KPIs and business insights.</p>
+</div>
+
+<div class="glass card">
+<h3>SQL Data Exploration</h3>
+<p>Advanced SQL queries for data insights and reporting.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+</a>
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=tusharrokade884&show_icons=true&theme=tokyonight">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharrokade884&layout=compact&theme=tokyonight">
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+<h2 class="title">Connect With Me</h2>
+
+<a href="mailto:rokadetushar884@gmail.com">
+📧 Email : rokadetushar884@gmail.com
+</a>
+
+<a href="https://www.linkedin.com/in/tushar-rokade-271437331" target="_blank">
+💼 LinkedIn : linkedin.com/in/tushar-rokade-271437331
+</a>
+
+<a href="https://github.com/tusharrokade884" target="_blank">
+💻 GitHub : github.com/tusharrokade884
+</a>
+
+</section>
+
+</section>
+
+</section>
+
+
+<footer>
+
+⭐ Designed by Tushar Rokade | Data Analyst Portfolio
+
+</footer>
+
+
+<script>
+
+var typed = new Typed("#typing",{
+strings:[
+"Data Analyst",
+"Python Developer",
+"Power BI Dashboard Creator",
+"Data Visualization Expert"
+],
+typeSpeed:60,
+backSpeed:40,
+loop:true
+});
+
+</script>
+
+</body>
+</html>
